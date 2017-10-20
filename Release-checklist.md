@@ -12,8 +12,9 @@ Here's an overview of what needs to be done to create a new release. As OpSim is
 - [ ] Generate and upload the code reference
 - [ ] Generate and upload the reference manual
 - [ ] Generate and upload the developers reference manual
+- [ ] Update the download section on the website
 - [ ] Make an announcement on the mailing lists
 - [ ] Make an announcement on the website
-- [ ] Publish the features page
-- [ ] Create a new features page for the next release
+- [ ] Publish the features page on the website
+- [ ] Create a new features page for the next release on the website
 - [ ] Start all over again!
