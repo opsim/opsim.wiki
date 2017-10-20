@@ -1,4 +1,4 @@
-Here's an overview of what needs to be done to create a new release. As OpSim is still in a vary immature state this list is fairly simple. As time progresses more elements will be added and complexity will increase. At some point we will focuss on automating part of the work.
+Here's an overview of what needs to be done to create a new release. As OpSim is still in a very immature state this list is fairly simple. As time progresses more elements will be added and complexity will increase. At some point we will focuss on automating part of the work.
 
 - [ ] Check the source documentation via autodoc and document any new items
 - [ ] Check compilation via travis-ci and follow-up on any build errors
