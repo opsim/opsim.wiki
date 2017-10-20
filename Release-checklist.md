@@ -3,10 +3,12 @@ Here's an overview of what needs to be done to create a new release. As OpSim is
 - [ ] Check the source documentation via the [autodoc](https://github.com/daar/opsim/tree/master/tools/autodoc) tool and document any new items
 - [ ] Check compilation via [travis-ci](https://travis-ci.org/daar/opsim) and follow-up on any build errors
 - [ ] Bump the OpSim version as a last commit
-- [ ] Create a clean source tree for building
-- [ ] Build a zip release for OpSim on Windows / Linux / Mac via PMake
-- [ ] Test each zip release manually
-- [ ] Create a new release on GitHub and attach the zip files
+- [ ] Tag the release in git
+- [ ] Create a clean source tree for building (`git clean -n -d -x` *-d=dry run* or clone a new tree)
+- [ ] Build a zip release for OpSim on Windows / Linux / Mac via `>pmake zip-release`
+- [ ] Test each zip release manually and upload to the FTP server for posterity
+- [ ] Create a new release on [GitHub](https://github.com/daar/opsim/releases) and attach the zip files
+- [ ] Upload a source zipfiles to the FTP server `>pmake src-release`
 - [ ] Generate and upload the code reference
 - [ ] Generate and upload the reference manual
 - [ ] Generate and upload the developers reference manual
@@ -14,3 +16,4 @@ Here's an overview of what needs to be done to create a new release. As OpSim is
 - [ ] Make an announcement on the website
 - [ ] Publish the features page
 - [ ] Create a new features page for the next release
+- [ ] Start all over again!
